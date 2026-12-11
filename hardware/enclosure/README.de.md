@@ -33,8 +33,5 @@ PETG empfohlen, weil die Federzungen der Taster flexen müssen und Q2/U6 unter L
 ## Geprüft am gedruckten Gehäuse
 
 - Taster TS-1187A: Die Stößel im Deckel betätigen alle Taster zuverlässig (Betätigerhöhe 1,5 mm, `BTN_H`/`BTN_GAP`), obwohl es für die Taster kein 3D-Modell gibt.
-
-## Noch ungeprüft
-
-- USB-C hat kein 3D-Modell. Die Öffnung (12,4 × 6,6 mm, Mitte 1,6 mm über der Platine) folgt dem Datenblatt.
-- Die Lage der Kabeleinführung der KF128 ist nicht bemaßt. Die Öffnung reicht von 1 bis 8 mm über der Platine.
+- USB-C-Öffnung (12,4 × 6,6 mm, nach Datenblatt, ohne 3D-Modell): Stecker passt.
+- Kabeleinführung der KF128-Klemmen (Öffnung 1–8 mm über der Platine): Kabel lassen sich anklemmen und einlegen.
