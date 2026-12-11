@@ -30,8 +30,11 @@ PETG empfohlen, weil die Federzungen der Taster flexen müssen und Q2/U6 unter L
 4. 4× M3 Senkkopf von unten (M3 × 16 oder M3 × 20, selbstschneidend in die 2,5-mm-Vorbohrung). Die Schrauben klemmen die Platine zwischen Bolzen und Deckelsäulen.
 5. Optional: Laschen (Ø 3,6 mm, gesenkt) zum Anschrauben unter den TV-Schrank.
 
+## Geprüft am gedruckten Gehäuse
+
+- Taster TS-1187A: Die Stößel im Deckel betätigen alle Taster zuverlässig (Betätigerhöhe 1,5 mm, `BTN_H`/`BTN_GAP`), obwohl es für die Taster kein 3D-Modell gibt.
+
 ## Noch ungeprüft
 
-- Die Taster TS-1187A haben kein 3D-Modell. Der Stößel endet 0,4 mm über der angenommenen Betätigerhöhe von 1,5 mm (`BTN_H`/`BTN_GAP`). Am Muster prüfen.
 - USB-C hat kein 3D-Modell. Die Öffnung (12,4 × 6,6 mm, Mitte 1,6 mm über der Platine) folgt dem Datenblatt.
 - Die Lage der Kabeleinführung der KF128 ist nicht bemaßt. Die Öffnung reicht von 1 bis 8 mm über der Platine.
