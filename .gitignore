@@ -1,0 +1,10 @@
+*-backups/
+*.lck
+fp-info-cache
+backup/
+hardware/.history/
+*.kicad_prl
+_autosave-*
+*.kicad_pcb.bak
+.DS_Store
+__pycache__/

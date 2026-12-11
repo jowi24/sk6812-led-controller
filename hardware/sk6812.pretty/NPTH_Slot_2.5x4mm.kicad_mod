@@ -1,0 +1,85 @@
+(footprint "NPTH_Slot_2.5x4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Non-plated slot 2.5 x 4 mm (cable tie strain relief), no copper; sk6812 project footprint")
+	(tags "slot NPTH cable tie strain relief")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9b40be88-21b0-4870-a5b6-e6d7b49fceb2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NPTH_Slot_2.5x4mm"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "bde99db7-d4a1-4991-a034-41a3befedc4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e226d2d-8fa0-453f-a8c0-8c4c7cf0cfce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1cbfc65-585f-4ad4-adad-e55b37ac906e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(fp_rect
+		(start -2 -1.25)
+		(end 2 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9fcdce9b-fcbb-4467-aacc-74119b2700fb")
+	)
+	(fp_rect
+		(start -2.5 -1.75)
+		(end 2.5 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e6a2a96e-0fc4-40c1-8ebc-2c4a9b2cdf25")
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 4 2.5)
+		(drill oval 4 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d9f8e5c0-40e9-4da8-90db-bdb507c1899c")
+	)
+	(embedded_fonts no)
+)

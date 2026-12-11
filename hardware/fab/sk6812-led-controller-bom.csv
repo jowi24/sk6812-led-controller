@@ -1,0 +1,46 @@
+Item #,Designator,Qty,Manufacturer,Mfg Part #,Description / Value,Package/Footprint,Mounting Type,Your Instructions / Notes
+1,"C2,C5,C13",3,Samsung,CL10A105KB8NNNC,Capacitor MLCC 1uF 50V X5R 10%,0603,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C15849"
+2,C3,1,Samsung,CL21A106KAYNNNE,Capacitor MLCC 10uF 25V X5R 10%,0805,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C15850"
+3,"C4,C6,C11,C12,C19",5,Yageo,CC0603KRX7R9BB104,Capacitor MLCC 100nF 50V X7R 10%,0603,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C14663"
+4,C7,1,SamYoung,NXA 16V330 8*11.5,"Capacitor aluminium electrolytic 330uF 16V 105C, D8x11.5mm, pitch 3.5mm",Radial D8mm P3.5mm,THT,No substitution; Mount horizontally (lying flat); Alt. source: LCSC C165541
+5,C8,1,Samsung,CL21B105KBFNNNE,Capacitor MLCC 1uF 50V X7R 10%,0805,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C28323"
+6,"C9,C10,C21,C22",4,Samsung,CL32B106KBJNNNE,Capacitor MLCC 10uF 50V X7R 10%,1210,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C138687"
+7,C14,1,Samsung,CL10C101JB8NNNC,Capacitor MLCC 100pF 50V C0G 5%,0603,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C14858"
+8,"C15,C16,C17",3,Murata,GRM32ER61C476KE15L,Capacitor MLCC 47uF 16V X5R 10%,1210,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C77101"
+9,C18,1,Samsung,CL31A226KAHNNNE,Capacitor MLCC 22uF 25V X5R 10%,1206,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C12891"
+10,C20,1,Samsung,CL10B473KB8NNNC,Capacitor MLCC 47nF 50V X7R 10%,0603,SMD,"Substitute allowed: same value, voltage, dielectric, tolerance and size; Alt. source: LCSC C1622"
+11,C23,1,SamYoung,BXA35V47M6.3*6 6.3TP,"Capacitor aluminium electrolytic SMD 47uF 35V 105C, D6.3x6mm, ESR 0.44 Ohm",SMD D6.3mm,SMD,No substitution; Alt. source: LCSC C346954
+12,D1,1,Littelfuse,SMBJ22A,"TVS diode unidirectional 22V standoff, 600W",SMB (DO-214AA),SMD,No substitution; Alt. source: LCSC C10214
+13,D3,1,Hubei KENTO,KT-0603G,LED green 0603,0603,SMD,Substitute allowed: any 0603 green LED; Alt. source: LCSC C12624
+14,D4,1,Diodes Inc.,BZT52C5V1-7-F,Zener diode 5.1V 500mW,SOD-123,SMD,"Substitute allowed: any 5.1V 500mW zener, SOD-123; Alt. source: LCSC C151588"
+15,D5,1,Nexperia,"PESD5V0S1BA,115",ESD protection diode bidirectional 5V,SOD-323,SMD,No substitution; Alt. source: LCSC C19224
+16,"D6,D7",2,Nexperia,"PESD24VS1UA,115","ESD protection diode unidirectional 24V, 23pF (USB-C CC)",SOD-323,SMD,No substitution; Alt. source: LCSC C552476
+17,J3,1,Korean Hroparts,TYPE-C-31-M-12,"USB Type-C receptacle 16 pin, USB 2.0, SMD",USB-C 16P SMD,SMD,No substitution; Alt. source: LCSC C165948
+18,J4,1,Cixi Kefa Elec,KF128-5.08-3P-AA,"Screw terminal block 3 pin, pitch 5.08mm",Terminal block 1x3 P5.08mm,THT,No substitution; Mount horizontally (lying flat); Alt. source: LCSC C474953
+19,J6,1,Cixi Kefa Elec,KF128-5.08-2P-AA,"Screw terminal block 2 pin, pitch 5.08mm",Terminal block 1x2 P5.08mm,THT,No substitution; Mount horizontally (lying flat); Alt. source: LCSC C474952
+20,L1,1,Sunlord,MWSA1004S-2R2MT,"Power inductor 2.2uH 20%, Isat 16.5A, Irms 12A, 7mOhm, shielded",11x10mm SMD,SMD,No substitution; Alt. source: LCSC C408482
+21,Q1,1,JCET,MMBT3904(RANGE:100-300),NPN transistor 40V 200mA,SOT-23,SMD,"Substitute allowed: any MMBT3904 / 2N3904, SOT-23; Alt. source: LCSC C20526"
+22,Q2,1,Alpha & Omega,AOD4185,"P-channel MOSFET -40V -40A, 15mOhm",TO-252 (DPAK),SMD,No substitution; Alt. source: LCSC C400894
+23,"R3,R4,R5,R6,R10,R23,R27,R28",8,UNI-ROYAL,0603WAF1002T5E,Resistor 10k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C25804"
+24,R7,1,UNI-ROYAL,0603WAF3300T5E,Resistor 330 Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C23138"
+25,"R8,R9",2,UNI-ROYAL,0603WAF1001T5E,Resistor 1k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C21190"
+26,"R11,R16,R22,R29",4,UNI-ROYAL,0603WAF1003T5E,Resistor 100k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C25803"
+27,R12,1,UNI-ROYAL,0603WAF100JT5E,Resistor 10 Ohm 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C22859"
+28,R14,1,UNI-ROYAL,0603WAF3003T5E,Resistor 300k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C23024"
+29,R15,1,UNI-ROYAL,0603WAF4302T5E,Resistor 43k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C23172"
+30,R17,1,UNI-ROYAL,0603WAF6802T5E,Resistor 68k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C23231"
+31,R18,1,UNI-ROYAL,0603WAF2203T5E,Resistor 220k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C22961"
+32,R19,1,UNI-ROYAL,0603WAF3002T5E,Resistor 30k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C22984"
+33,"R20,R21",2,UNI-ROYAL,0603WAF4701T5E,Resistor 4.7k Ohm 1% 0.1W,0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C23162"
+34,R30,1,UNI-ROYAL,0603WAF6041T5E,Resistor 6.04k Ohm 1% 0.1W (HUSB238 VSET 9V),0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C25977"
+35,R31,1,UNI-ROYAL,0603WAF1052T5E,Resistor 10.5k Ohm 1% 0.1W (HUSB238 ISET 2A),0603,SMD,"Substitute allowed: any 0603 thick film resistor, same value and tolerance; Alt. source: LCSC C22855"
+36,"SW1,SW2,SW3",3,XKB Connection,TS-1187A-B-A-B,Tactile switch SPST 5.1x5.1mm SMD,SMD 5.1x5.1mm,SMD,No substitution; Alt. source: LCSC C318884
+37,U1,1,Espressif,ESP32-C3-WROOM-02-N4,"WiFi/BLE module ESP32-C3, 4MB flash, PCB antenna",Module 18x20mm SMD,SMD,No substitution; Alt. source: LCSC C2934560
+38,U2,1,Diodes Inc.,AP2112K-3.3TRG1,LDO regulator 3.3V 600mA,SOT-23-5,SMD,No substitution; Alt. source: LCSC C51118
+39,U3,1,Texas Instruments,SN74AHCT1G125DBVR,"Single buffer tri-state, TTL inputs, 5V",SOT-23-5,SMD,No substitution; Alt. source: LCSC C7484
+40,U4,1,STMicroelectronics,USBLC6-2SC6,"ESD protection array 2 lines, USB",SOT-23-6,SMD,No substitution; Alt. source: LCSC C7519
+41,U5,1,Hynetek,HUSB238_002DD,"USB PD sink controller 5-20V, I2C",DFN-10 3x3mm,SMD,No substitution; Alt. source: LCSC C7471904
+42,U6,1,Texas Instruments,TPS51396ARJER,"Synchronous buck converter 4.5-24V in, 8A",VQFN-20 3x3mm (RJE),SMD,No substitution; Alt. source: LCSC C3032872
+,,,,,,,,
+"DO NOT INSTALL (not part of assembly, footprint stays empty)",,,,,,,,
+DNP1,J5,0,generic,-,"Pin header 1x4, pitch 2.54mm, vertical (UART, optional)",Pin header 1x04 P2.54mm,THT,DO NOT INSTALL

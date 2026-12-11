@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "sk6812")(type "KiCad")(uri "${KIPRJMOD}/sk6812.pretty")(options "")(descr "sk6812 project footprints (U1/U6 without 0.2 mm thermal vias)"))
+)
